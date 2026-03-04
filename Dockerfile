@@ -8,4 +8,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-CMD ["python", "extract_ics.py"]
+CMD ["python", "load_supabase.py"]
