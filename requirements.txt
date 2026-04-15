@@ -1,2 +1,4 @@
 aiohttp==3.13.3
 ics
+tatsu==5.8.3
+supabase
